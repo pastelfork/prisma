@@ -1,0 +1,14 @@
+name: prisma-hacking-ape
+
+networks:
+  custom:
+     - name: mainnet-virtual           # Required
+       chain_id: 1                     # Required
+       ecosystem: ethereum             # The ecosystem name, can either be new or an existing
+       base_ecosystem_plugin: ethereum  # The ecosystem base-class, defaults to the default ecosystem
+       default_provider: geth          # Default is the generic node provider
+
+geth:
+  ethereum:
+    mainnet:
+      uri: https://virtual.mainnet.rpc.tenderly.co/4df02a5f-7f0e-4ea1-9c6a-486e7b1b8303

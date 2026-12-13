@@ -1,0 +1,8 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
+
+unknown_chain = { key = "", chain = 1, url = "https://virtual.mainnet.rpc.tenderly.co/4df02a5f-7f0e-4ea1-9c6a-486e7b1b8303" }
