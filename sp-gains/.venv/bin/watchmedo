@@ -1,4 +1,4 @@
-#!/Users/saml/repos/prisma-sp-gains/.venv/bin/python
+#!/Users/saml/repos/defi/prisma/sp-gains/.venv/bin/python
 # -*- coding: utf-8 -*-
 import re
 import sys
